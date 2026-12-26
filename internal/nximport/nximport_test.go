@@ -15,7 +15,8 @@ func TestFetchMapsCatalog(t *testing.T) {
 		}
 		_, _ = w.Write([]byte(`{"count":2,"titles":[
  {"title_id":"01fe000000000000","published":true,"publisher":"OpenPak","category":"tool","version":65536,"version_label":"1.0.1",
-  "updated_at":1790000000,"size_bytes":1234,"distribution":{"source":"https://github.com/x/y","permission":"GPL-3.0, from x/y"},
+  "updated_at":1790000000,"size_bytes":1234,"has_nsp":true,"has_nro":true,"nro":{"version":65536,"version_label":"1.0.1","size_bytes":900},
+  "distribution":{"source":"https://github.com/x/y","permission":"GPL-3.0, from x/y"},
   "localized":{"ja":{"name":"ja name"},"en-US":{"name":"My App","description":"d"}},"default_lang":"ja"},
  {"title_id":"01aa000000000000","published":false,"localized":{"ja":{"name":"only ja"}},"default_lang":"fr"},
  {"title_id":""}]}`))
